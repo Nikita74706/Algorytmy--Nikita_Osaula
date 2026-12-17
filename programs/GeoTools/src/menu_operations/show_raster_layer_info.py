@@ -6,6 +6,13 @@ def show_raster_layer_info():
     data = get_layer()
 
     if data is None:
+            messagebox.showwarning(
+                "Brak warstwy",
+                "Najpierw wczytaj warstwę rastrową."
+            )
+            return
+
+    if data is None:
         return
 
     _, profile = data

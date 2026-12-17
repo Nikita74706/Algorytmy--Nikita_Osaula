@@ -5,8 +5,14 @@ from src.data_service import get_layer
 def save_raster():
     data = get_layer()
 
+
+
     if data is None:
-        return
+                messagebox.showwarning(
+                    "Brak warstwy",
+                    "Najpierw wczytaj warstwę rastrową."
+                )
+                return
 
     layer, profile = data
 
